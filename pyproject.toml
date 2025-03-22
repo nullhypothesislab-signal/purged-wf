@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "purged-wf"
+version = "0.2.0"
+description = "Walk-forward validation, combinatorial purged cross-validation (CPCV), and performance attribution for systematic trading research."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "statsmodels>=0.13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
